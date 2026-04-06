@@ -1,0 +1,180 @@
+/* Custom Animations */
+@keyframes blink {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0;
+    }
+}
+
+@keyframes blob {
+    0%, 100% {
+        transform: translate(0, 0) scale(1);
+    }
+    25% {
+        transform: translate(20px, -50px) scale(1.1);
+    }
+    50% {
+        transform: translate(-20px, 20px) scale(0.9);
+    }
+    75% {
+        transform: translate(50px, 50px) scale(1.05);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Tailwind Custom Class */
+.animate-blink {
+    animation: blink 1s infinite;
+}
+
+.animate-blob {
+    animation: blob 7s infinite;
+}
+
+.animation-delay-2000 {
+    animation-delay: 2s;
+}
+
+.animation-delay-4000 {
+    animation-delay: 4s;
+}
+
+/* Navbar scrolling effect */
+#navbar {
+    background-color: rgba(3, 7, 30, 0);
+    transition: all 0.3s ease;
+}
+
+#navbar.scrolled {
+    background-color: rgba(3, 7, 30, 0.8);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+}
+
+/* Fade in animation for sections */
+.fade-in-section {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade-in-section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #030718;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #2563eb;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #1d4ed8;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Active nav link styling */
+.nav-link.active {
+    background-color: rgba(37, 99, 235, 0.2);
+    color: #93c5fd;
+    border-bottom: 2px solid #3b82f6;
+}
+
+@media (min-width: 768px) {
+    .nav-link.active {
+        border-bottom: 2px solid #3b82f6;
+        border-radius: 0;
+        background-color: transparent;
+        padding-bottom: 10px;
+    }
+}
+
+/* Text gradient effect */
+.bg-clip-text {
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Responsive text sizes */
+@media (max-width: 768px) {
+    h2 {
+        font-size: 2rem;
+    }
+}
+
+/* Smooth hover transitions */
+* {
+    transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+/* Portfolio grid centered alignment */
+.grid.justify-items-center.lg\:justify-items-start {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 1.5rem;
+    justify-items: center;
+}
+
+@media (min-width: 1024px) {
+    .grid.justify-items-center.lg\:justify-items-start {
+        justify-items: start;
+    }
+}
+
+/* Portfolio grid - last row centering for odd number of items */
+.grid > div:nth-last-child(1):nth-child(3n + 1):nth-child(3n + 2) {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Mobile menu animation */
+#mobile-menu {
+    animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Tech stack badge hover effect */
+.bg-blue-900 {
+    cursor: pointer;
+    position: relative;
+}
+
+/* Copy feedback animation */
+#copy-feedback {
+    animation: fadeInUp 0.3s ease-out;
+}

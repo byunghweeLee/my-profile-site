@@ -1,0 +1,36 @@
+# 운영 체제
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# 편집기
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.vim/
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# 빌드 결과물
+dist/
+build/
+.next/
+out/
+
+# 환경 변수
+.env
+.env.local
+.env.*.local
+
+# 기타
+.DS_Store
+*.log
+.cache/
